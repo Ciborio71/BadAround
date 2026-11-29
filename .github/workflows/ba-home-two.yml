@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          ref: 6fe46eb29c2e5d4aedf7d3434108521f960ac641
+          ref: f96f5ad43120fe006e4a10ef34044415b3b82be8
           path: prior-source
           persist-credentials: false
       - uses: actions/setup-node@v4
