@@ -10,9 +10,9 @@ const {chromium}=require('playwright-core');const assert=require('node:assert/st
   assert.equal(await page.locator('.ba-footer-spotty__text').innerText(),'Dai una mano a Spotty. Segui la tua zona e condividi quello che noti con chi vive vicino a te.');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no overflow '+width);
   const box=await page.locator('.ba-footer-spotty').boundingBox(),main=await page.locator('.ba-footer-main').boundingBox(),legal=await page.locator('.ba-footer-bottom').boundingBox();
-  assert(Math.abs(box.x-main.x)<1&&Math.abs(box.x-legal.x)<1,'footer alignment '+width);assert(box.y+box.height<=main.y,'banner above columns');
-  if(width<=900){const copy=await page.locator('.ba-footer-spotty__copy').boundingBox(),image=await art.boundingBox();assert(image.y>=copy.y+copy.height-1,'mobile text above art');assert(Math.abs(image.width/image.height-1.5)<.01,'uncropped image');}
-  await page.evaluate(()=>{document.body.tabIndex=-1;document.body.focus();window.scrollTo(0,0)});await page.keyboard.press('Tab');assert(await cta.evaluate(el=>el===document.activeElement),'CTA reachable by Tab');
+  assert(Math.abs(main.x-legal.x)<1,'footer alignment '+width);assert(box.x>=main.x&&box.x+box.width<=main.x+main.width+1,'Spotty inside footer');if(width>1100){const nav=await page.locator('.ba-footer-nav').boundingBox();assert(box.x>=nav.x+nav.width,'Spotty in right column');}
+  if(width<=1100){const copy=await page.locator('.ba-footer-spotty__copy').boundingBox(),image=await art.boundingBox();assert(image.y>=copy.y+copy.height-1,'mobile text above art');assert(Math.abs(image.width/image.height-1.5)<.01,'uncropped image');}
+  await page.evaluate(()=>{document.body.tabIndex=-1;document.body.focus();window.scrollTo(0,0)});for(let i=0;i<20;i++){await page.keyboard.press('Tab');if(await cta.evaluate(el=>el===document.activeElement))break;}assert(await cta.evaluate(el=>el===document.activeElement),'CTA reachable by Tab');
   assert.equal(await cta.evaluate(el=>getComputedStyle(el).outlineStyle),'solid');
   await page.route('https://badaround.it/sentinelle/',r=>r.fulfill({contentType:'text/html',body:'<h1>Sentinelle</h1>'}));
   if(width===1440||width===375){await page.evaluate(()=>document.activeElement.blur());await page.locator('.ba-site-footer').screenshot({path:`spotty-footer-${width}.png`});}

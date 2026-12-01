@@ -3,15 +3,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 ?>
 <footer class="ba-site-footer">
 	<div class="ba-container--wide">
-		<section class="ba-footer-spotty" aria-labelledby="ba-footer-spotty-title">
-			<img class="ba-footer-spotty__art" src="<?php echo esc_url( get_stylesheet_directory_uri() . '/assets/spotty-banner-sentinelle.webp' ); ?>" width="1536" height="1024" loading="lazy" decoding="async" alt="">
-			<div class="ba-footer-spotty__copy">
-				<h2 id="ba-footer-spotty-title">Spotty</h2>
-				<p class="ba-footer-spotty__subtitle">La tua sentinella di quartiere</p>
-				<p class="ba-footer-spotty__text">Dai una mano a Spotty. Segui la tua zona e condividi quello che noti con chi vive vicino a te.</p>
-				<a class="ba-footer-spotty__cta" href="<?php echo esc_url( home_url( '/sentinelle/' ) ); ?>">Diventa una Sentinella</a>
-			</div>
-		</section>
+
 		<div class="ba-footer-main">
 			<div class="ba-footer-brand">
 				<a class="ba-brand ba-brand--footer" href="<?php echo esc_url( home_url( '/' ) ); ?>">
@@ -46,6 +38,15 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 					<a href="<?php echo esc_url( home_url( '/segnala-un-evento/' ) ); ?>">Segnala un evento</a>
 				</div>
 			</div>
+		<section class="ba-footer-spotty" aria-labelledby="ba-footer-spotty-title">
+			<img class="ba-footer-spotty__art" src="<?php echo esc_url( get_stylesheet_directory_uri() . '/assets/spotty-banner-sentinelle.webp' ); ?>" width="1536" height="1024" loading="lazy" decoding="async" alt="">
+			<div class="ba-footer-spotty__copy">
+				<h2 id="ba-footer-spotty-title">Spotty</h2>
+				<p class="ba-footer-spotty__subtitle">La tua sentinella di quartiere</p>
+				<p class="ba-footer-spotty__text">Dai una mano a Spotty. Segui la tua zona e condividi quello che noti con chi vive vicino a te.</p>
+				<a class="ba-footer-spotty__cta" href="<?php echo esc_url( home_url( '/sentinelle/' ) ); ?>">Diventa una Sentinella</a>
+			</div>
+		</section>
 		</div>
 
 		<div class="ba-footer-bottom">
