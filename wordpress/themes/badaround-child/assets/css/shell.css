@@ -75,3 +75,8 @@
  .ba-site-header .ba-header-actions{gap:10px}
  .ba-site-header .ba-menu-toggle{display:block}
 }
+
+/* Keep footer content aligned with the standard page content container. */
+html body .ba-site-footer>.ba-container--wide{box-sizing:border-box;width:calc(100% - 80px);max-width:1440px;margin-inline:auto;padding-inline:0}
+@media(max-width:1099px){html body .ba-site-footer>.ba-container--wide{width:calc(100% - 48px)}}
+@media(max-width:760px){html body .ba-site-footer>.ba-container--wide{width:calc(100% - 40px)}}
