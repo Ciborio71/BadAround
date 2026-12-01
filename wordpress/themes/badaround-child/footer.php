@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 			</span>
 					<span class="ba-brand__wordmark">Bad<span>Around</span></span>
 				</a>
-				<p>La rete locale che raccoglie segnalazioni utili, richieste di aiuto e informazioni dal territorio.</p>
+				<p>BadAround è la piattaforma gratuita per condividere segnalazioni locali in Italia: furti, veicoli rubati, animali smarriti, oggetti ritrovati e situazioni di pericolo. Scopri cosa succede nel tuo quartiere e scambia informazioni utili con la community per prenderti cura del territorio.</p>
 				<p class="ba-footer-note">BadAround non è un servizio di emergenza. In caso di pericolo immediato contatta il 112 o l'autorità competente.</p>
 			</div>
 
