@@ -10,5 +10,5 @@ function wp_date($s){return '2026';}
 function wp_footer(){}
 ob_start();echo '<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">';
 foreach(['base','shell'] as $name)echo '<link rel="stylesheet" href="/wordpress/themes/badaround-child/assets/css/'.$name.'.css">';
-echo '</head><body>';require dirname(__DIR__).'/wordpress/themes/badaround-child/footer.php';
+echo '<style>body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif}</style></head><body>';require dirname(__DIR__).'/wordpress/themes/badaround-child/footer.php';
 $html=ob_get_clean();file_put_contents(dirname(__DIR__).'/spotty-footer-fixture.html',$html);
