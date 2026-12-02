@@ -86,8 +86,8 @@ html body .ba-site-footer .ba-footer-main{grid-template-columns:minmax(0,1.1fr) 
 html body .ba-site-footer .ba-footer-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 html body .ba-site-footer .ba-footer-spotty{position:relative;display:flex;flex-direction:column;overflow:hidden;background:#031e3f;border-radius:18px;margin:0;min-width:0}
 html body .ba-site-footer .ba-footer-spotty__copy{order:1;padding:16px 24px 22px}
-html body .ba-site-footer #ba-footer-spotty-title{font-size:32px;font-weight:800;line-height:1.05;letter-spacing:-.03em;color:#fff;margin:0 0 8px}
-html body .ba-site-footer .ba-footer-spotty__subtitle{font-size:15px;line-height:1.25;font-weight:750;color:#00d3bf;margin:0 0 12px}
+html body .ba-site-footer #ba-footer-spotty-title{font-size:44px;font-weight:800;line-height:1.05;letter-spacing:-.03em;color:#fff;margin:0 0 8px}
+html body .ba-site-footer .ba-footer-spotty__subtitle{font-size:20px;line-height:1.25;font-weight:750;color:#00d3bf;margin:0 0 12px}
 html body .ba-site-footer .ba-footer-spotty__text{font-size:15px;line-height:1.5;color:#fff;margin:0 0 18px}
 html body .ba-site-footer .ba-footer-spotty__art{order:0;display:block;width:100%;height:auto;object-fit:contain}
 html body .ba-site-footer .ba-footer-spotty__cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 16px;box-sizing:border-box;max-width:100%;border-radius:11px;background:#fa1743;color:#fff;text-decoration:none;font-size:15px;font-weight:750;line-height:1.3}
@@ -104,12 +104,12 @@ html body .ba-site-footer .ba-footer-spotty__cta:focus-visible{outline:3px solid
 }
 
 /* Name and descriptor sit in the artwork's blue space beside Spotty's face. */
-html body .ba-site-footer .ba-footer-spotty__identity{position:absolute;top:clamp(28px,3vw,48px);left:5%;width:43%;z-index:1}
+html body .ba-site-footer .ba-footer-spotty__identity{position:absolute;top:8px;left:5%;width:45%;z-index:1}
 html body .ba-site-footer #ba-footer-spotty-title em{font-style:italic}
 html body .ba-site-footer .ba-footer-spotty__subtitle{margin-bottom:0}
 @media(max-width:600px){
  html body .ba-site-footer .ba-footer-spotty__copy{padding:16px 20px 22px}
- html body .ba-site-footer .ba-footer-spotty__identity{top:26px}
- html body .ba-site-footer #ba-footer-spotty-title{font-size:28px}
- html body .ba-site-footer .ba-footer-spotty__subtitle{font-size:13px;line-height:1.2}
+ html body .ba-site-footer .ba-footer-spotty__identity{top:6px}
+ html body .ba-site-footer #ba-footer-spotty-title{font-size:36px}
+ html body .ba-site-footer .ba-footer-spotty__subtitle{font-size:16px;line-height:1.2}
 }
