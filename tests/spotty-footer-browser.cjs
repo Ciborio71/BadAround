@@ -5,7 +5,7 @@ const {chromium}=require('playwright-core');const assert=require('node:assert/st
   await page.setViewportSize({width,height:1100});const cta=page.locator('.ba-footer-spotty__cta'),art=page.locator('.ba-footer-spotty__art');
   await art.scrollIntoViewIfNeeded();await art.evaluate(el=>el.decode());
   assert.equal(await cta.getAttribute('href'),'https://badaround.it/sentinelle/');assert.equal(await art.getAttribute('loading'),'lazy');assert.equal(await art.getAttribute('alt'),'');
-  assert.equal((await page.locator('#ba-footer-spotty-title').innerText()).replace(/\s+/g,' '),'Aiuta Spotty, la tua sentinella di quartiere');assert.equal(await cta.innerText(),'Diventa una sentinella');
+  assert.equal((await page.locator('#ba-footer-spotty-title').innerText()).replace(/\s+/g,' '),'AIUTA SPOTTY, LA TUA SENTINELLA DI QUARTIERE');assert.equal(await cta.innerText(),'Diventa una sentinella');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no overflow '+width);
   const box=await page.locator('.ba-footer-spotty').boundingBox(),main=await page.locator('.ba-footer-main').boundingBox(),legal=await page.locator('.ba-footer-bottom').boundingBox();
   assert(Math.abs(main.x-legal.x)<1,'footer alignment '+width);assert(box.x>=main.x&&box.x+box.width<=main.x+main.width+1,'Spotty inside footer');if(width>1100){const nav=await page.locator('.ba-footer-nav').boundingBox();assert(box.x>=nav.x+nav.width,'Spotty in right column');}

@@ -111,3 +111,5 @@ jobs:
 # Verify ultra-wide hero label separation up to 4096 CSS pixels.
 
 # Matched compact reporting and process banners.
+
+# Verify uppercase footer heading copy.
