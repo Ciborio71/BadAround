@@ -40,6 +40,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 			</div>
 		<section class="ba-footer-spotty" aria-labelledby="ba-footer-spotty-title">
 			<h2 id="ba-footer-spotty-title">Aiuta <em>Spotty</em>, <span>la tua sentinella di quartiere</span></h2>
+			<p class="ba-footer-spotty__description">Segui la tua zona e condividi quello che noti con chi vive vicino a te.</p>
 			<div class="ba-footer-spotty__visual"><img class="ba-footer-spotty__art" src="<?php echo esc_url( get_stylesheet_directory_uri() . '/assets/spotty-banner-sentinelle.webp' ); ?>" width="1536" height="1024" loading="lazy" decoding="async" alt="">
 			<div class="ba-footer-spotty__copy"><a class="ba-footer-spotty__cta" href="<?php echo esc_url( home_url( '/sentinelle/' ) ); ?>">Diventa una sentinella</a></div></div>
 		</section>

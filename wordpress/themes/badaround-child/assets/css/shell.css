@@ -106,3 +106,5 @@ html body .ba-site-footer .ba-footer-spotty__cta:focus-visible{outline:3px solid
  html body .ba-site-footer .ba-footer-spotty__copy{padding:0}
  html body .ba-site-footer .ba-footer-spotty__cta{font-size:13px}
 }
+
+html body .ba-site-footer .ba-footer-spotty__description{margin:0 0 16px;color:#fff;font-size:.9rem;line-height:1.55}
