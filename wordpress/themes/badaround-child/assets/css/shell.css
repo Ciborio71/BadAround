@@ -108,3 +108,5 @@ html body .ba-site-footer .ba-footer-spotty__cta:focus-visible{outline:3px solid
 }
 
 html body .ba-site-footer .ba-footer-spotty__description{margin:0 0 16px;color:#fff;font-size:.9rem;line-height:1.55}
+
+.ba-site-footer .ba-footer-content-rules{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);color:#b7c7d5;font-size:.82rem;line-height:1.6}.ba-site-footer .ba-footer-content-rules p{margin:0 0 8px}.ba-site-footer .ba-footer-content-rules strong{color:#fff}.ba-site-footer .ba-footer-content-rules a{color:#00d3bf;text-decoration:underline}

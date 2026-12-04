@@ -92,8 +92,9 @@ if ( 'location' === $key ) : ?></div>
 <?php endif;
 if ( 'media' === $key ) : ?>
 	<div class="ba-native-media" data-native-media>
+		<p id="ba-native-media-rights" class="ba-native-help"><strong>Condividi responsabilmente.</strong> Carica solo materiali che hai il diritto di utilizzare e condividere, con le autorizzazioni necessarie. Non sono ammessi contenuti che rendano identificabili minori, violino la privacy o contengano accuse e dati personali non necessari alla segnalazione. <?php $content_rules_page = get_page_by_path( 'segnalazioni-privacy-e-moderazione' ); if ( $content_rules_page && 'publish' === $content_rules_page->post_status ) : ?> <a href="<?php echo esc_url( get_permalink( $content_rules_page ) ); ?>">Regole sui contenuti, privacy e moderazione</a><?php endif; ?></p>
 		<label for="ba-native-media-files">Scegli immagini (facoltativo)</label>
-		<input id="ba-native-media-files" type="file" multiple accept="image/jpeg,image/png,image/webp" aria-describedby="ba-native-media-help ba-native-media-formats ba-native-media-notice" disabled>
+		<input id="ba-native-media-files" type="file" multiple accept="image/jpeg,image/png,image/webp" aria-describedby="ba-native-media-help ba-native-media-formats ba-native-media-rights ba-native-media-notice" disabled>
 		<p id="ba-native-media-help" class="ba-native-help">Massimo 5 immagini, 5 MiB (5.242.880 byte) ciascuna. Scegli «Sì» per aggiungerle. L’anteprima locale non conferma il caricamento: attendi lo stato «Accettata».</p>
 		<p id="ba-native-media-formats" class="ba-native-help" data-media-formats></p>
 		<p data-media-count></p>

@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          ref: b1cf16ecbeb787b56e0dd2bdb25598f775e55e5d
+          ref: b5c6117757c10f11481ee39ec3a0f0537f7f8e23
           path: prior-source
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -31,6 +31,7 @@ jobs:
           php -l wordpress/themes/badaround-child/functions.php
           php -l wordpress/themes/badaround-child/inc/home-two.php
           php -l wordpress/themes/badaround-child/footer.php
+          php -l wordpress/themes/badaround-child/template-parts/native-report/step.php
           php -l wordpress/themes/badaround-child/page-home-2.php
           php -l wordpress/plugins/badaround-core/includes/class-badaround-event-seo.php
           php -l wordpress/themes/badaround-child/inc/event-heading.php

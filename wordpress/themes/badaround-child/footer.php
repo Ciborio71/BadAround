@@ -46,6 +46,8 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 		</section>
 		</div>
 
+		<div class="ba-footer-content-rules"><p><strong>Condividi responsabilmente.</strong> Carica solo materiali che hai il diritto di utilizzare e condividere, con le autorizzazioni necessarie. Non sono ammessi contenuti che rendano identificabili minori, violino la privacy o contengano accuse e dati personali non necessari alla segnalazione.</p><p><?php $content_rules_page = get_page_by_path( 'segnalazioni-privacy-e-moderazione' ); if ( $content_rules_page && 'publish' === $content_rules_page->post_status ) : ?> <a href="<?php echo esc_url( get_permalink( $content_rules_page ) ); ?>">Regole sui contenuti, privacy e moderazione</a><?php endif; ?></p></div>
+
 		<div class="ba-footer-bottom">
 			<p>© <?php echo esc_html( wp_date( 'Y' ) ); ?> BadAround. Tutti i diritti riservati.</p>
 			<p>Informazioni locali generate dalla community e soggette a moderazione.</p>
